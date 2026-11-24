@@ -1,5 +1,20 @@
 { "updates": [
     {
+        "date": "2026-11-23",
+        "img": "insider-promo.jpg",
+        "imgAlt": "Paramount Insider ad image for Sonic 4",
+        "blurb": "Instagram ad for Paramount Insider teases <i>Sonic 4</i> trailer.",
+        "link": "https://www.instagram.com/p/DgGGmPdMWKm",
+        "linkLabel": "See ad"
+    },
+    {
+        "date": "2026-11-19",
+        "img": "brendan-murphy.jpg",
+        "imgAlt": "Photo of Brendan Murphy",
+        "blurb": "Brendan Murphy is to return to <i>Sonic 4</i> as Jim Carrey's acting double.",
+        "link": "https://www.sonicstadium.org/articles/sonic/brendan-murphy-reprises-eggman-acting-double-role-for-sonic-4-r3794/"
+    },
+    {
         "date": "2026-11-09",
         "img": "sonic-4-title.jpg",
         "imgAlt": "Sonic 4 title from teaser video",
